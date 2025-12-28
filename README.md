@@ -11,7 +11,7 @@
 
 1. **Clone the repository**
     ```bash
-    git clone https://github.com/anas-er25/Signature-lectronique-Et-V-rification-Avec-Python-Flask.git
+    git clone https://github.com/anas-er25/Signature-electronique-et-verification-avec-Python-Flask.git
     cd projet_signature_flask
     ```
 
