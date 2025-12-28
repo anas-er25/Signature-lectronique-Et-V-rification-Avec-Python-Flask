@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Signature électronique</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body class="min-h-screen bg-gray-100 flex items-center justify-center">
+    <main class="w-full max-w-md bg-white shadow-lg rounded-xl p-8">
+      
+      <!-- Titre -->
+      <h1 class="text-2xl font-bold text-center text-gray-800 mb-6">
+        Signature électronique
+      </h1>
+
+      <!-- Formulaire -->
+      <form method="post" enctype="multipart/form-data" class="space-y-4">
+        <div>
+          <label
+            for="file"
+            class="block text-sm font-medium text-gray-700 mb-1"
+          >
+            Choisir un fichier
+          </label>
+
+          <input
+            id="file"
+            type="file"
+            name="file"
+            required
+            class="block w-full text-sm text-gray-600
+                   file:mr-4 file:py-2 file:px-4
+                   file:rounded-lg file:border-0
+                   file:text-sm file:font-semibold
+                   file:bg-blue-50 file:text-blue-700
+                   hover:file:bg-blue-100"
+          />
+        </div>
+
+        <button
+          type="submit"
+          class="w-full bg-blue-600 text-white py-2 rounded-lg font-semibold
+                 hover:bg-blue-700 transition"
+        >
+          Signer
+        </button>
+      </form>
+
+      <!-- Liens -->
+      <nav class="mt-6 text-center space-y-2">
+        <a
+          href="/verify"
+          class="block text-blue-600 hover:underline text-sm font-medium"
+        >
+          Vérifier une signature
+        </a>
+
+        <a
+          href="/signatures"
+          class="block text-blue-600 hover:underline text-sm font-medium"
+        >
+          <strong>Voir les signatures enregistrées</strong>
+        </a>
+      </nav>
+
+    </main>
+  </body>
+</html>
